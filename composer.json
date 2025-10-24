@@ -1,0 +1,13 @@
+{
+    "name": "yourname/php-mvc-framework",
+    "description": "A simple PHP MVC framework with routing",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
